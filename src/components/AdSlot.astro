@@ -1,0 +1,31 @@
+---
+interface Props {
+  slotId: string;
+  format?: string;
+  responsive?: string;
+  variant?: 'horizontal' | 'card';
+}
+
+const {
+  slotId,
+  format = 'auto',
+  responsive = 'true',
+  variant = 'horizontal',
+} = Astro.props;
+
+const minHeight = variant === 'card' ? 'min-h-[250px]' : 'min-h-[90px]';
+---
+
+<div class={`ad-slot bg-neutral-100/50 dark:bg-neutral-800/50 ${minHeight} w-full overflow-hidden`}>
+  <ins
+    class="adsbygoogle block w-full"
+    style="display:block"
+    data-ad-client="ca-pub-MOCK_PUBLISHER_ID"
+    data-ad-slot={slotId}
+    data-ad-format={format}
+    data-full-width-responsive={responsive}
+  ></ins>
+</div>
+<script is:inline>
+  (window.adsbygoogle = window.adsbygoogle || []).push({});
+</script>
