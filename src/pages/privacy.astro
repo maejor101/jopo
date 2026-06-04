@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import { SITE_NAME } from '../lib/site';
 ---
 
 <Layout
-  title="Privacy Policy | jopo"
-  description="Privacy Policy for jopo — how we collect, use, and protect visitor information."
+  title={`Privacy Policy | ${SITE_NAME}`}
+  description={`Privacy Policy for ${SITE_NAME} — how we collect, use, and protect visitor information.`}
 >
   <SiteHeader variant="compact" />
 
@@ -17,16 +18,16 @@ import SiteHeader from '../components/SiteHeader.astro';
       </header>
 
       <p>
-        At jopo, accessible from jopo.co.za, one of our main priorities is the privacy of our
-        visitors. This Privacy Policy document contains types of information that is collected and
-        recorded by jopo and how we use it.
+        At {SITE_NAME}, one of our main priorities is the privacy of our visitors. This Privacy
+        Policy document contains types of information that is collected and recorded by {SITE_NAME}
+        and how we use it.
       </p>
 
       <section>
         <h2 class="mb-2 text-lg font-bold text-slate-900 dark:text-slate-100">Log Files</h2>
         <p>
-          jopo follows a standard procedure of using log files. These files log visitors when they
-          visit websites. The information collected by log files includes internet protocol (IP)
+          {SITE_NAME} follows a standard procedure of using log files. These files log visitors when
+          they visit websites. The information collected by log files includes internet protocol (IP)
           addresses, browser type, Internet Service Provider (ISP), date and time stamp,
           referring/exit pages, and possibly the number of clicks. These are not linked to any
           information that is personally identifiable.
@@ -36,11 +37,11 @@ import SiteHeader from '../components/SiteHeader.astro';
       <section>
         <h2 class="mb-2 text-lg font-bold text-slate-900 dark:text-slate-100">Cookies and Web Beacons</h2>
         <p>
-          Like any other website, jopo uses &ldquo;cookies&rdquo;. These cookies are used to store
-          information including visitors&apos; preferences, and the pages on the website that the
-          visitor accessed or visited. The information is used to optimize the users&apos;
-          experience by customizing our web page content based on visitors&apos; browser type
-          and/or other information.
+          Like any other website, {SITE_NAME} uses &ldquo;cookies&rdquo;. These cookies are used to
+          store information including visitors&apos; preferences, and the pages on the website that
+          the visitor accessed or visited. The information is used to optimize the users&apos;
+          experience by customizing our web page content based on visitors&apos; browser type and/or
+          other information.
         </p>
       </section>
 
@@ -75,15 +76,15 @@ import SiteHeader from '../components/SiteHeader.astro';
           Each of our advertising partners has their own Privacy Policy for their policies on user
           data. For easier access, we hyperlinked to their Privacy Policies above. Third-party ad
           servers or ad networks use technologies like cookies, JavaScript, or Web Beacons that are
-          used in their respective advertisements and links that appear on jopo, which are sent
-          directly to users&apos; browsers. They automatically receive your IP address when this
+          used in their respective advertisements and links that appear on {SITE_NAME}, which are
+          sent directly to users&apos; browsers. They automatically receive your IP address when this
           occurs. These technologies are used to measure the effectiveness of their advertising
           campaigns and/or to personalize the advertising content that you see on websites that you
           visit.
         </p>
         <p>
-          Note that jopo has no access to or control over these cookies that are used by third-party
-          advertisers.
+          Note that {SITE_NAME} has no access to or control over these cookies that are used by
+          third-party advertisers.
         </p>
       </section>
 

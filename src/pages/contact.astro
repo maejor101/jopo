@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import { SITE_NAME, CONTACT_EMAIL } from '../lib/site';
 ---
 
 <Layout
-  title="Contact Us | jopo"
-  description="Contact jopo for platform support, feedback, or technical assistance."
+  title={`Contact Us | ${SITE_NAME}`}
+  description={`Contact ${SITE_NAME} for platform support, feedback, or technical assistance.`}
 >
   <SiteHeader variant="compact" />
 
@@ -22,7 +23,7 @@ import SiteHeader from '../components/SiteHeader.astro';
       <section class="rounded-lg border border-amber-200 bg-amber-50 p-4 dark:border-amber-900/50 dark:bg-amber-950/30">
         <h2 class="font-bold text-slate-900 dark:text-slate-100">Important Notice Before You Message Us</h2>
         <p class="mt-2">
-          jopo is a job vacancy listing index.
+          {SITE_NAME} is a job vacancy listing index.
           <strong class="text-slate-900 dark:text-slate-100">
             We do not hire applicants directly, and we do not process Z83 forms or CV submissions via
             email.
@@ -39,10 +40,10 @@ import SiteHeader from '../components/SiteHeader.astro';
           <li>
             <span class="font-medium text-slate-900 dark:text-slate-200">Email Support:</span>{' '}
             <a
-              href="mailto:support@jopo.co.za"
+              href={`mailto:${CONTACT_EMAIL}`}
               class="text-[#0B2747] underline hover:text-amber-600 dark:text-amber-400 dark:hover:text-amber-300"
             >
-              support@jopo.co.za
+              {CONTACT_EMAIL}
             </a>
           </li>
           <li>

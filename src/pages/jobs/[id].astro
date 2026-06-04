@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import { fetchJobs, getJobById, parseRequirements } from '../../lib/jobs';
+import { SITE_NAME } from '../../lib/site';
 
 const { id } = Astro.params;
 const { jobs, error: fetchError } = await fetchJobs();
@@ -11,7 +12,7 @@ const requirements = job ? parseRequirements(job.requirements) : [];
 ---
 
 <Layout
-  title={job ? `${job.title} | Public Sector Youth Jobs` : 'Opportunity Not Found'}
+  title={job ? `${job.title} | ${SITE_NAME}` : 'Opportunity Not Found'}
   description={job ? `${job.department} — ${job.location}. ${job.opportunity_type}.` : undefined}
 >
   <SiteHeader variant="compact" />
